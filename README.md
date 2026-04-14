@@ -76,7 +76,7 @@
 ## 📤 推送方式
 
 1. **脚本推送**：`bash /home/node/.openclaw/cron/huijing-push.sh`
-2. **QQ 推送**：在 QQ 上@伊斯（499633220）
+2. **会话推送**：在会话中@伊斯
 3. **本地复制**：从 `/home/node/.openclaw/workspace/memory/huijing-output-XXX.txt` 复制
 
 ---
